@@ -1,0 +1,9 @@
+
+<?php
+$a = 50;
+$b = 20;
+
+$sub = $a - $b;
+
+echo "Subtraction = " . $sub;
+?>
